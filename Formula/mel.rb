@@ -1,8 +1,8 @@
 class Mel < Formula
   desc "Create Melius canvases and run AI image/video generations from your terminal"
   homepage "https://docs.melius.com"
-  url "https://registry.npmjs.org/@melius-ai/cli/-/cli-0.63.0.tgz"
-  sha256 "130acc049263ca436f743101ea049320963ceb6ced372d07c684517375bafb92"
+  url "https://registry.npmjs.org/@melius-ai/cli/-/cli-0.64.0.tgz"
+  sha256 "09468be899b301ef68c2683aa68dfe1c8562d301970b819fc347c6d193164486"
   license "MIT"
 
   depends_on "node"
